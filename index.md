@@ -28,3 +28,8 @@ I'm a Computer Science student at UC San Diego.
 
 > Learning by building.
 
+---
+
+[My Projects](projects.html)
+
+[UC San Diego](https://ucsd.edu)
