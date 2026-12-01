@@ -33,3 +33,5 @@ I'm a Computer Science student at UC San Diego.
 [My Projects](projects.html)
 
 [UC San Diego](https://ucsd.edu)
+
+![My Image](./photo.png)
